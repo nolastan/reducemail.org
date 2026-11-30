@@ -5,6 +5,7 @@ date: "2024-01-21T20:35:41.000Z"
 updated: "2024-01-24T21:55:42.000Z"
 excerpt: "This one form removes your mailing address from up to 19 lists"
 feature_image: "https://reducemail.org/content/images/2023/12/harry-david-banner.png"
+feature_image_alt: "A Harry & David catalog addressed to “or current resident”"
 featured: false
 status: "published"
 ---
@@ -21,11 +22,11 @@ Luckily, 1-800-Flowers has an opt-out form on their website. Once you submit thi
 
 First, the site will ask you for your *jurisdiction* which in most cases is simply the state you live in. Next, there is a dropdown labeled *I am*. Select *Prospective Customer / Direct Mail Recipient* from the dropdown.
 
-![](https://reducemail.org/content/images/2023/12/image-2.png)
+![The Harry & David privacy form's dropdown, with “Prospective Customer/Direct Mail Recipient” selected](https://reducemail.org/content/images/2023/12/image-2.png)
 
 Once you make that selection, another field will appear labeled *Opt Me Out of.* From the dropdown, selection *Direct Mail.*
 
-![](https://reducemail.org/content/images/2023/12/image-1.png)
+![The form's request type set to Opt Out, with Direct Mail checked](https://reducemail.org/content/images/2023/12/image-1.png)
 
 If you can find a *Customer Number* on the mailer, it can help the company track down your record, but if you can't find your customer it's alright to leave this field blank.
 
@@ -51,7 +52,7 @@ Finally, select the brand from the drop-down menu. There are 19 brands to choose
 18. Farm2Florist
 19. Floriology Institute
 
-![](https://reducemail.org/content/images/2023/12/image-3.png)
+![The form's brand list, with Harry & David checked among 1-800-Flowers.com, Cheryl's Cookies, The Popcorn Factory and others](https://reducemail.org/content/images/2023/12/image-3.png)
 
 After that you simply tick the legal checkbox giving third-party [TrustArc](https://trustarc.com/) permission to complete your request, then click the *Submit* button.
 

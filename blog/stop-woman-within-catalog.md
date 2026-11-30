@@ -14,7 +14,7 @@ Are you tired of receiving catalogs that you never asked for? If you've received
 
 The web address is simple: [womanwithin.com/catalog-preferences](https://www.womanwithin.com/catalog-preferences)
 
-![](https://reducemail.org/content/images/2023/10/image-6.png)
+![Woman Within's Catalog Preferences page, with “Stop Receiving Catalogs” selected](https://reducemail.org/content/images/2023/10/image-6.png)
 
 While the text at the top of the page is a bit misleading – it indicates the form below makes it so you *start* receiving the catalog—this form gives you an option to stop receiving catalogs, or to simply receive fewer catalogs if you want.
 
