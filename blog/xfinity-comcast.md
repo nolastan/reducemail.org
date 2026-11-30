@@ -5,6 +5,7 @@ date: "2023-10-14T07:20:58.000Z"
 updated: "2025-08-23T07:56:04.000Z"
 excerpt: "In addition to stopping physical junk mail, you can also block spam phone calls and say no to solicitors."
 feature_image: "https://reducemail.org/content/images/2023/10/xfinity.png"
+feature_image_alt: "An Xfinity envelope on a table next to a cup of tea"
 featured: false
 status: "published"
 ---
@@ -13,7 +14,7 @@ status: "published"
 
 Are you tired of your important letters (hello wedding invitations 💍) getting lost among the shuffle of advertisements you don't need? Comcast and Xfinity are common culprits of junk mail—and luckily they provide a form where you opt-out.
 
-![](https://reducemail.org/content/images/2023/10/image-5.png)
+![Comcast's “Managing Communications from Xfinity and Comcast Business” page, with sections for sales calls, informational calls and promotional mailing](https://reducemail.org/content/images/2023/10/image-5.png)
 
 [Open Opt-Out Form](https://pc2.mypreferences.com/Comcast/OptOut/Default.aspx)
 

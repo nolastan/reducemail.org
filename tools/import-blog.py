@@ -703,7 +703,7 @@ def build(meta):
         feature = (
             '          <figure class="article__feature">\n'
             "            %s\n"
-            "          </figure>\n" % img_tag(feature_url, "").replace(
+            "          </figure>\n" % img_tag(feature_url, meta.get("feature_image_alt", "")).replace(
                 'loading="lazy"', 'loading="eager" fetchpriority="high"'
             )
         )
