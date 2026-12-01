@@ -18,9 +18,9 @@ Nearly every household in the United States receives junk mail from Save.com. In
 
 *Valassis Headquarters (By Dwight Burdette, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0), via Wikimedia Commons)*
 
-Are you looking to opt-out of these promotional mailers? Save.com makes unsubscribing surprisingly easy. All you have to do is enter your mailing address on their [Delivery Options form](https://save.com/mailing/delivery-options). After six weeks, you should stop receiving mail from Save.com
+Are you looking to opt-out of these promotional mailers? Save.com makes unsubscribing surprisingly easy. All you have to do is enter your mailing address on their [Delivery Options form](https://www.save.com/manage). After six weeks, you should stop receiving mail from Save.com
 
-> [Delivery Options | Save.com](https://save.com/mailing/delivery-options)
+> [Manage Mailings & Data Preferences | Save.com](https://www.save.com/manage)
 > Save.com Logo
 
 Since the mailers are addressed to "Resident" rather than to any particular person, there's no need to enter your name on the form.

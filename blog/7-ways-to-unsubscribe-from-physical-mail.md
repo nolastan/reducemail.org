@@ -26,7 +26,7 @@ While cancelling your mail might be infeasible—if not impossible—there are a
 
 ![DMAchoice status panels for catalogs, magazine offers and other mail offers, each marked Updated](https://cdn-images-1.medium.com/max/1600/1*K5ROugLRDYPpTpg6aOQq9A.png)
 
-*The Data & Marketing Association* is a trade organization that shares your data and mailing address with its member corporations. You can [create an account on their website](http://dmachoice.thedma.org) and pay $4 to opt-out of their lists.
+*The Data & Marketing Association* is a trade organization that shares your data and mailing address with its member corporations. You can [create an account on their website](https://www.dmachoice.org/) and pay $4 to opt-out of their lists.
 
 ### 2. Opt-out of credit and insurance offers
 
@@ -54,7 +54,7 @@ This one may come as a surprise: you can actually say no to the Yellow Pages. [Y
 
 ![A RedPlum coupon circular with HoneyBaked ham coupons](https://cdn-images-1.medium.com/max/1600/1*4VUAgVcdkztIWC4y8wVU3Q.png)
 
-Next time you get a book of coupons in the mail, take a look at the sender. It’s most likely Save.com (formerly RetailMeNot, which was formerly RedPlum). The good news: they make it painless to [remove yourself from Save.com's list](https://save.com/mailing/delivery-options) online. The bad news: if your mail carrier is as careless as mine, you’ll still receive the coupons—just with someone else’s name and address.
+Next time you get a book of coupons in the mail, take a look at the sender. It’s most likely Save.com (formerly RetailMeNot, which was formerly RedPlum). The good news: they make it painless to [remove yourself from Save.com's list](https://www.save.com/manage) online. The bad news: if your mail carrier is as careless as mine, you’ll still receive the coupons—just with someone else’s name and address.
 
 You can also [opt-out of Share Local Media](https://opt-out.sharelocalmedia.com/), which is used by Casper, Harry's, Grubhub, and Lyft among others.
 
