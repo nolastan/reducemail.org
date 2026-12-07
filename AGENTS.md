@@ -58,6 +58,11 @@ Images live at the paths Ghost served them from, so the old image URLs still res
 become JPEGs, and `localize()` in the importer follows the changed extension. Run the
 optimizer first, then the importer, so `width`/`height` match the files on disk.
 
+PNG screenshots are additionally palette-compressed with
+`pngquant --quality=80-95 --speed 1 --strip --skip-if-larger --force --ext .png <file>`,
+which cuts them by about 70% with no visible change (it converts Display P3 screenshots
+to sRGB). Run it on any new PNG screenshot before committing.
+
 `tools/imported-images.json` maps each externally hosted image URL to its local copy. When
 regenerating it, match on the filename *stem* — the optimizer changes extensions, so an
 exact-path check silently drops those entries and the pages fall back to hotlinking.
