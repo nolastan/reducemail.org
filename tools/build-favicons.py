@@ -59,6 +59,8 @@ DOMAINS = {
     "Woman Within": "womanwithin.com",
     "Xfinity Comcast": "xfinity.com",
     "ACLU": "aclu.org",
+    "Special Olympics": "specialolympics.org",
+    "St. Joseph&#39;s Indian School": "stjo.org",
 }
 
 UA = (
