@@ -26,7 +26,7 @@ slash (`/start-here/`), matching the URLs the site used on Ghost.
 | `opt-out-forms/index.html` | Brand opt-out form directory |
 | `privacy-portals/index.html` | Data-deletion portal directory |
 | `about/index.html` | About |
-| `<slug>/index.html` | One article each, 27 of them, at the root so the Ghost URLs still resolve |
+| `<slug>/index.html` | One article each, 28 of them, at the root so the Ghost URLs still resolve |
 | `404.html` | Not-found page GitHub Pages serves for any unmatched path |
 | `styles.css` | Hand-authored design system (tokens → base → components) |
 | `directory-filter.js` | Client-side filter shared by both directory pages |
@@ -75,7 +75,7 @@ originals turn up, drop them into `content/images/imported/talktomel/`, remove t
 and rebuild. Everything else from talktomel was recovered from the archive's capture of
 `blog.talktomel.com`, the blog's earlier home.
 
-The homepage `#resources` section lists all 27 articles as three themed shelves of nine. It
+The homepage `#resources` section lists all 28 articles as three themed shelves (ten, nine, nine). It
 is deliberately sized to that count — no pagination, no "view all". Adding an article means
 placing it on a shelf by hand and rebalancing.
 
