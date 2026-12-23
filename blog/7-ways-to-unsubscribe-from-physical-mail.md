@@ -2,7 +2,7 @@
 title: "How to unsubscribe from postal mail"
 slug: "7-ways-to-unsubscribe-from-physical-mail"
 date: "2023-01-04T17:56:41.000Z"
-updated: "2025-11-04T06:49:45.000Z"
+updated: "2026-12-23T12:00:00.000Z"
 excerpt: "While cancelling your mail might be infeasible—if not impossible—there are a few steps you can take to significantly decrease the amount of junk mail you receive."
 feature_image: "https://images.unsplash.com/photo-1599689480836-750e460d23e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDEzNHx8cG9zdGFsfGVufDB8fHx8MTY5NjU0Mzk2NHww&ixlib=rb-4.0.3&q=80&w=2000"
 feature_image_alt: "A USPS mail truck driving down a residential street"
@@ -26,7 +26,9 @@ While cancelling your mail might be infeasible—if not impossible—there are a
 
 ![DMAchoice status panels for catalogs, magazine offers and other mail offers, each marked Updated](https://cdn-images-1.medium.com/max/1600/1*K5ROugLRDYPpTpg6aOQq9A.png)
 
-*The Data & Marketing Association* is a trade organization that shares your data and mailing address with its member corporations. You can [create an account on their website](https://www.dmachoice.org/) and pay $4 to opt-out of their lists.
+*The Data & Marketing Association* is a trade organization that shares your data and mailing address with its member corporations. You can [create an account on their website](https://www.dmachoice.org/) and pay $8 to opt out of their lists for 10 years.
+
+Getting mail for someone who has died, or who moved out before you moved in? DMAchoice has a separate list for that, and there are a few other steps. [Here's how to stop mail for a previous resident or someone who has died](/stop-mail-previous-resident-deceased/).
 
 ### 2. Opt-out of credit and insurance offers
 
