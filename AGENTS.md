@@ -37,6 +37,7 @@ slash (`/start-here/`), matching the URLs the site used on Ghost.
 | `tools/optimize-images.py` | Downscales and re-encodes `content/images/` (run before the importer) |
 | `tools/build-sitemap.py` | Regenerates `sitemap.xml` from the pages' canonical tags |
 | `tools/build-favicons.py` | Self-hosts brand favicons and card tints for the Opt-Out Forms page |
+| `tools/build-structured-data.py` | Writes schema.org JSON-LD (articles, homepage) from each page's meta tags |
 
 Header and footer markup is duplicated per page — when you change one, change them all
 (the five section pages, every article, and `404.html`). Adding a brand means adding one
@@ -99,6 +100,16 @@ adding or removing a page:
 It reads each page's canonical tag, so a page missing one is skipped and reported. `404.html`
 is skipped by design: it carries `noindex` and no canonical. `robots.txt` points crawlers at
 the sitemap and keeps them out of `blog/` and `tools/`.
+
+Each article's `<head>` ends with a schema.org `BlogPosting` JSON-LD block, and the
+homepage has a `WebSite` block, so search results can show the site name and article
+dates. They are built from the page's own title, description, canonical, `og:image` and
+`article:*_time` tags, so don't edit them by hand: after adding an article, changing its
+title or description, or bumping `article:modified_time`, run
+
+    python3 tools/build-structured-data.py
+
+It replaces the block in place and is a no-op when nothing changed.
 
 ## Core Design Principles
 1. **Free-first framing** — every page reinforces this is free, public, and community-driven
