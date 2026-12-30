@@ -6,6 +6,7 @@ it is not part of serving the site. The generated HTML is committed and is the
 source of truth — rerunning this overwrites any hand edits to those pages.
 
     python3 tools/import-blog.py
+    python3 tools/build-structured-data.py   # re-adds the JSON-LD this drops
 """
 
 import html
