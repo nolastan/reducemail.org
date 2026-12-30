@@ -915,10 +915,10 @@ h3,
   flex: none;
 }
 
-/* --- Resources (homepage index of the 27 articles) ------------------------ */
+/* --- Resources (homepage index of the 28 articles) ------------------------ */
 
-/* Twenty-seven articles split evenly across three themes, so the section is
-   three columns of nine — one shelf per theme, no truncation, no "view all". */
+/* Twenty-eight articles split across three themes (ten, nine, nine) — one
+   shelf per theme, no truncation, no "view all". */
 .shelves {
   display: grid;
   gap: 24px;
