@@ -115,7 +115,7 @@ It replaces the block in place and is a no-op when nothing changed.
 1. **Free-first framing** — every page reinforces this is free, public, and community-driven
 2. **Trust over urgency** — calm, reassuring tone; avoid pushy CTAs or artificial deadlines
 3. **Accessibility** — high contrast, readable typography, simple navigation
-4. **Privacy-respecting** — no tracking scripts, no analytics by default, minimal external dependencies
+4. **Privacy-respecting** — Fathom is the only analytics: it counts page views and opt-out form clicks, without cookies. Add no other tracking script, and keep external dependencies minimal
 
 ## When Creating Content
 - Follow the design system in [`docs/design-system.md`](docs/design-system.md) for colors, typography, spacing, and components
@@ -123,15 +123,6 @@ It replaces the block in place and is a no-op when nothing changed.
 - Keep copy conversational, benefit-forward, and sourced where applicable (FTC, DMA, USPS)
 - Prefer flat/semi-flat illustrations over photography
 - Never introduce monetization language, pricing tiers, or subscription framing
-
-## Common Page Types
-| Type | Location Pattern | Key Components |
-|------|------------------|----------------|
-| Homepage | `pages/index.html` or root | Hero intro, featured resources, value prop, donation banner |
-| Guide / Article | `pages/guides/*.html` or `/guides/` | Reading column, TOC, callouts, inline downloads |
-| Template Generator | `pages/generator/*.html` | Form inputs, live preview, download actions |
-| Directory | `pages/directory/*.html` or `/directory/` | Searchable table, filters, expandable rows |
-| FAQ | `pages/faq/*.html` | Collapsible Q&A sections, related links |
 
 ## Tone Checklist
 ✅ Conversational but not silly  
