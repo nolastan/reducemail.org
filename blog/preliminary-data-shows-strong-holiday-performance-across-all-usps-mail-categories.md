@@ -18,7 +18,7 @@ USPS delivery was impacted in some local markets due to industry-wide transporta
 Some quick facts that helped the Postal Service stay on track this holiday season:
 
 1. In November, 137 new package sorting machines were installed, expanding daily package processing capacity to 60 million.
-2. 249 new processing machines have been installed since the launch of the [Delivering for America plan](https://about.usps.com/what/strategic-plans/delivering-for-america/) in March 2021, part of a $40 billion investment in the postal network.
+2. 249 new processing machines have been installed since the launch of the [Delivering for America plan](https://about.usps.com/newsroom/national-releases/2021/0323-usps-unveils-10-year-plan-to-achieve-financial-sustainability-and-service-excellence.htm) in March 2021, part of a $40 billion investment in the postal network.
 3. Over 100,000 part-time workers shifted to full time roles since the beginning of 2021
 4. USPS hired 20,000 seasonal employees
 
